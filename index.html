@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daily AI & Tech News</title>
+<meta name="description" content="Read the daily AI and technology briefing. Search by topic or date, explore business implications and follow original sources.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#112039;font:17px/1.58 system-ui}header{background:#091930;color:white;border-bottom:5px solid #24d8b2}main,section{max-width:1060px;margin:auto;padding:25px 5%}section{position:relative;overflow:hidden;padding-block:38px}section:after{content:'';position:absolute;right:-100px;top:-55px;width:400px;height:400px;border-radius:50%;background:repeating-radial-gradient(ellipse at 38% 55%,transparent 0 9px,#30dcc443 10px 11px);transform:skewX(-20deg);pointer-events:none}h1,h2{font-family:Georgia,serif;line-height:1.09;letter-spacing:-.035em}h1{font-size:clamp(36px,6vw,66px);margin:10px 0;position:relative;z-index:1}h2{font-size:clamp(31px,4vw,46px);max-width:780px;margin:15px 0}small,b,label{font:bold 12px/1.5 system-ui;text-transform:uppercase;letter-spacing:.09em;color:#006b63}header small{color:#58efd1}nav{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:30px}label{flex:1}input,select,button{background:white;color:#132440;border:1px solid #abb8be;font:16px system-ui;border-radius:6px;padding:11px;min-height:46px;width:100%;margin-top:5px}button{cursor:pointer;width:auto;background:#122842;color:white}button:hover{background:#006b63}article{border-top:1px solid #9baab1;padding:25px 0;scroll-margin:15px}article:target{border-top:4px solid #00a287}h3{font:700 clamp(23px,3vw,31px)/1.2 system-ui;letter-spacing:-.03em;margin:9px 0}p{max-width:76ch;margin:13px 0}aside{background:#e3efe9;padding:14px 20px;border-left:3px solid #008573;margin:18px 0}a{color:#005e67;overflow-wrap:anywhere}footer{font-size:15px}footer button{font-size:14px;padding:6px 11px;min-height:34px;margin-right:14px}#intro{padding-bottom:17px}#intro p{font:21px/1.5 Georgia}section a{color:white;position:relative;z-index:1}@media(max-width:650px){label:first-child{flex-basis:100%}section:after{opacity:.3}select{max-width:87vw}nav{gap:6px}}@media print{nav,button,section a,section:after{display:none}header,body{background:white;color:black}article{break-inside:avoid}main,section{padding:5px}footer a:after{content:" " attr(href)}}
+</style>
+<header><section><small>Technology briefing &nbsp; / &nbsp; Dubai</small><h1>Daily AI &amp; Tech News</h1><a href="https://www.youtube.com/@DailyAITechNews-g4y">Watch on YouTube ↗</a></section></header>
+<main><nav><label>Search archive<input id="q" type="search" placeholder="Search all stories"></label><label>Edition<select id="day"></select></label><label>Topic<select id="topic"></select></label><button id="reset">Latest</button><button onclick="print()">Print / PDF</button></nav>
+<div id="intro" aria-live="polite">Loading editions…</div><div id="feed"></div></main>
+<script>
+const $=id=>document.getElementById(id),q=$('q'),day=$('day'),topic=$('topic'),intro=$('intro'),feed=$('feed');
+function add(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+const dateText=d=>new Date(d+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+fetch('archive.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
+data.sort((a,b)=>b.date.localeCompare(a.date));day.add(new Option('All dates',''));data.forEach(d=>day.add(new Option(dateText(d.date),d.date)));
+topic.add(new Option('All topics',''));[...new Set(data.flatMap(d=>d.cards.map(c=>c.topic)))].sort().forEach(t=>topic.add(new Option(t,t)));
+const initial=new URLSearchParams(location.search).get('date');day.value=initial||data[0].date;
+function draw(){
+feed.replaceChildren();intro.replaceChildren();const d=data.find(x=>x.date===day.value);
+let count=0;const result=add(intro,'small','');add(intro,'h2',d?d.title:'Explore the archive');if(d&&!q.value&&!topic.value)add(intro,'p',d.summary);
+for(const x of data){if(d&&d!==x)continue;x.cards.forEach((c,i)=>{
+if(topic.value&&c.topic!==topic.value||!Object.values(c).join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))return;
+count++;const a=add(feed,'article','');a.id='story-'+x.date+'-'+(i+1);
+add(a,'small',dateText(x.date)+'  ·  '+c.topic+'  /  '+c.level);add(a,'h3',c.title);add(a,'p',c.body);
+if(c.context)add(a,'p',c.context);if(c.impact){const box=add(a,'aside','');add(box,'b','Why it matters');add(box,'div',c.impact)}
+const f=add(a,'footer',''),btn=add(f,'button','Copy story link');btn.onclick=async()=>{const url=location.origin+location.pathname+'?date='+x.date+'#'+a.id;try{await navigator.clipboard.writeText(url);btn.textContent='Link copied'}catch{prompt('Copy this address',url)}};
+if(/^https:\/\//.test(c.url)){const link=add(f,'a',c.source+' ↗');link.href=c.url;link.target='_blank';link.rel='noopener noreferrer'}
+})}
+result.textContent=(d?dateText(d.date):data.length+' editions')+'  /  '+count+(count===1?' story':' stories');if(!count)add(feed,'p','No matches. Try another term or choose All topics.')}
+function update(){history.replaceState(null,'',location.pathname+'?date='+day.value);draw()}
+q.oninput=()=>{day.value='';update()};day.onchange=topic.onchange=update;$('reset').onclick=()=>{q.value=topic.value='';day.value=data[0].date;update()};draw();if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()
+}).catch(()=>{intro.textContent='The archive could not load. Refresh to try again.'})
+</script></html>

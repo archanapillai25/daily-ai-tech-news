@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Human control, chip financing and verifiable AI",
+    "status": "Reviewed",
+    "summary": "December 13 reporting on Australian cyber resilience and AI financing, with recent regulated AI company context and evergreen code evaluation research.",
+    "watch": "No independently verified new cooling, water, storage, memory or prompt-injection breakthrough selected in this window. Watch incident attribution and supplier solvency.",
+    "actions": "Enforce independent authorization, test recovery, verify requirements traceability and evaluate generated code with independent tests.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Australia calls for human control of AI amid cyber disruption",
+        "body": "Reuters reported on December 13 that Prime Minister Anthony Albanese urged AI executives to strengthen cooperation with Australian security agencies and keep humans in control. Retail, banking, healthcare and postal services have experienced disruption. Woolworths estimated A$180 million in lost sales after an outage lasting nearly a week. OpenAI said it found no evidence linking its models to the recent attacks; AI causation is not established.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/",
+        "published": "2026-12-13",
+        "context": "Human control means people retain authority over consequential actions, with software enforcing permission limits. For example, an agent investigating a suspicious payment should not automatically freeze every customer account.",
+        "impact": "Test incident recovery, independent approval and restricted agent permissions. Measure restoration and business impact, not just technical availability."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Confirmed",
+        "title": "Chip-backed financing reaches $232 billion, FT reports",
+        "body": "The Financial Times reports that financing backed by AI processors has reached $232 billion, with most transactions completed in 2026. Borrowers can spread equipment costs over time rather than paying everything upfront. CoreWeave helped pioneer this approach; Lambda and Iren are also participants.",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7",
+        "published": "2026-12-13",
+        "context": "Collateral is an asset pledged to a lender. A GPU can lose resale value as newer chips arrive. If demand falls, both rental income and collateral value may decline. Financing volume is not operational computing capacity.",
+        "impact": "Cloud buyers should examine supplier financial resilience, delivery commitments, electricity, cooling, water, memory, storage and network readiness. Future financing growth is a forecast, not a certainty."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "REMATIQ raises $23 million for regulated AI workflows",
+        "body": "Recent context, originally announced December 10: REMATIQ says it raised $23 million in Series A funding to expand its life-sciences compliance platform and US presence. It combines AI agents with structured relationships between regulatory requirements, product records and quality evidence.",
+        "source": "REMATIQ",
+        "url": "https://rematiq.com/articles/rematiq-raises-23m-series-a",
+        "published": "2026-12-10",
+        "context": "A knowledge graph connects related facts, such as a device requirement, its test and its approval. GxP refers to good-practice requirements in regulated industries. The company reports customer adoption and validation; independent performance and regulatory acceptance of individual outputs are not established by the announcement.",
+        "impact": "Adjacent competitors include Veeva and MasterControl in regulated quality workflows. Buyers should test traceability, change control, human review and missing requirements rather than trusting fluent documentation."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Evergreen research: HumanEval measures whether generated code works",
+        "body": "Mark Chen, Jerry Tworek, Heewoo Jun and colleagues at OpenAI introduced HumanEval in Evaluating Large Language Models Trained on Code, submitted July 7, 2021. The benchmark executes Python solutions against tests. The authors reported 28.8% of problems solved by Codex and 70.2% with 100 samples per problem.",
+        "source": "OpenAI authors / arXiv",
+        "url": "https://arxiv.org/abs/2107.03374",
+        "published": "2021-07-07",
+        "context": "Repeated sampling means generating several candidate solutions. A passing unit test checks behavior on selected inputs, not every possible input. The original arXiv report is a preprint; peer-reviewed publication was not verified. Results concern historical models and small Python tasks, not current enterprise coding agents.",
+        "impact": "Use independent acceptance tests, hidden edge cases, security checks and integration tests. Measure first-attempt success separately from success after retries."
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "Security resilience, private AI and the real cost of computing",
     "status": "Reviewed",

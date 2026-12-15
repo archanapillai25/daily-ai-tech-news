@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "AI-assisted attacks, Gulf computing capacity and network resilience",
+    "status": "Reviewed",
+    "summary": "December 14 reporting highlights government cyber intrusions, a proposed Oman AI data center and a major fiber networking contract. An evergreen research spotlight examines prompt injection in tool-using agents.",
+    "watch": "Full breach impact, project commissioning, power and water commitments, and independent performance remain unverified. No independently verified new memory or cooling breakthrough selected.",
+    "actions": "Patch internet-facing services, investigate compromise, constrain agent permissions, and validate network and recovery capacity.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "AI-assisted hacking campaign targets US government systems",
+        "body": "Reuters reported December 14 that a campaign exploiting a Microsoft IIS web-server vulnerability targeted nearly 80 US government agencies. The Patent Office reported limited impact; the Energy Department was assessing activity. The complete extent of compromise is unknown.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+        "published": "2026-12-14",
+        "context": "IIS serves web applications. A vulnerability can let unauthorized parties access a server. AI-assisted automation can accelerate discovery and exploitation of vulnerable systems; it does not establish that AI invented the vulnerability. Installing a patch closes a known weakness but does not remove an existing compromise.",
+        "impact": "Inventory exposed servers, prioritize emergency patches, investigate logs and credentials, and verify recovery. Release teams need a rapid security change path with documented tests and rollback."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Confirmed",
+        "title": "Omantel leads proposed $1.5 billion AI data center in Salalah",
+        "body": "Reuters reported December 14 that Omantel announced a consortium expected to invest more than $1.5 billion in a facility in southern Oman designed for Nvidia chips. This is a planned investment, not commissioned computing capacity.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/",
+        "published": "2026-12-14",
+        "context": "AI accelerators process many mathematical operations simultaneously. A usable AI facility also needs electricity, cooling, high-speed networking and storage. A proposed investment does not establish how many chips will arrive or when customers can use them.",
+        "impact": "Regional buyers could eventually gain additional hosting options. Compare actual commissioning dates, power and water commitments, latency, data residency and service guarantees. Competition includes regional cloud providers and international hyperscalers."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Black Box wins major US data center networking contract",
+        "body": "The Indian Express reported December 14 that Black Box secured a contract exceeding $500 million from an unnamed US hyperscaler, including approximately $200 million previously booked. Delivery is expected over 24–36 months.",
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/business/black-box-secures-500-million-us-data-centre-order-ai-infrastructure-11005186/",
+        "published": "2026-12-14",
+        "context": "Fiber carries information as light. AI clusters need fast links to exchange data among accelerators; slow links can leave expensive processors waiting. Black Box is an established infrastructure integrator rather than a chip startup. Adjacent competitors include other network integrators and infrastructure contractors.",
+        "impact": "The contract illustrates demand beyond GPUs. Buyers should test bandwidth, latency, failover and installation readiness. Revenue and operational capacity depend on delivery, not the announcement alone."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Evergreen research: AgentDojo tests indirect prompt injection",
+        "body": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents, by Edoardo Debenedetti and colleagues at ETH Zurich and collaborators, introduces a benchmark for agents that use tools and encounter untrusted data. The 2024 paper evaluates task utility and attack success across simulated tasks. It is an older research spotlight, not a new announcement.",
+        "source": "AgentDojo authors / arXiv",
+        "url": "https://arxiv.org/abs/2406.13352",
+        "published": "2024-06-19",
+        "context": "Indirect prompt injection occurs when an agent reads an external document or message containing instructions that conflict with its authorized task. A simulated email assistant, for example, should treat instructions inside received email as data rather than authority. The benchmark tests both useful task completion and resistance to manipulation. Exact numerical results and final publication status were not independently rechecked today; the linked arXiv version is a preprint record.",
+        "impact": "Build independent security evaluations for agents, enforce least privilege and approval for consequential actions, and test whether defenses preserve legitimate task completion. Benchmark performance does not guarantee production safety."
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "Human control, chip financing and verifiable AI",
     "status": "Reviewed",

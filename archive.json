@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "AI coding security, memory supply and the rise of CPU-powered agents",
+    "status": "Reviewed",
+    "summary": "December 15 reporting highlights threats to AI development tools, a memory-price forecast, follow-up on Cloudflare's CPU agreement and new funding for AI security evaluations. An evergreen research spotlight explains how SWE-bench tests real software repairs.",
+    "watch": "Watch independent validation of AI security controls, memory manufacturing capacity and Cloudflare's planned 2027 deployment. No fresh verified water or cooling breakthrough is included today.",
+    "actions": "Add agent permission tests, dependency checks and private software-repair evaluations to release gates. Track end-to-end latency, memory usage and cost per completed task.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "AI development workflows are becoming security targets",
+        "body": "Health-ISAC's December 15 threat briefing highlights reported attacks against AI coding workflows, including Claude Code and Codex, and a Microsoft 365 email-spoofing flaw. These are reported threats, not evidence that every installation is compromised.",
+        "source": "Health-ISAC",
+        "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-15-2026/",
+        "published": "2026-12-15",
+        "context": "A coding agent can read files, install packages and execute commands. A dependency is code supplied by another developer; if compromised, it may influence the agent or the software build. An apparently legitimate package could expose a workflow to unwanted actions.",
+        "impact": "Use isolated development environments, dependency scanning, restricted credentials, approval for sensitive actions and auditable change records. Test malicious repository content as well as ordinary application defects."
+      },
+      {
+        "topic": "Storage innovations",
+        "level": "Assumption",
+        "title": "Memory chip prices may ease from 2028",
+        "body": "Omdia forecasts a peak in DRAM prices in 2027 followed by declines from 2028, according to December 15 Reuters reporting. This is a forecast rather than a guaranteed price trajectory.",
+        "source": "Reuters via The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/memory-chip-prices-set-slide-2028-supply-outpaces-demand",
+        "published": "2026-12-15",
+        "context": "DRAM is working memory. High-bandwidth memory moves data rapidly to AI accelerators. Manufacturing capacity, demand and product mix affect prices; storage drives are a different category. A company buying servers may face higher costs even if its software needs no additional processing power.",
+        "impact": "Budget for multiple price scenarios, measure memory usage and choose model sizes according to actual workload requirements. Watch production growth and AI infrastructure demand."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Confirmed",
+        "title": "Cloudflare's $8.6 billion agreement highlights CPU demand",
+        "body": "December 15 follow-up coverage examines Cloudflare's December 14 announcement of a seven-year agreement exceeding $8.6 billion with an unnamed US AI company. Approximately $7.9 billion relates to CPU infrastructure; more than $750 million relates to cloud services. Delivery is planned during 2027, not already operational.",
+        "source": "Cloudflare (original announcement; December 15 follow-up in Barron's)",
+        "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+        "published": "2026-12-14",
+        "context": "GPUs accelerate model calculations, while general-purpose CPUs handle application logic, permissions, network requests and orchestration. An agent booking a meeting needs ordinary software services as well as a model. The contract illustrates the importance of both types of computing.",
+        "impact": "Benchmark complete agent workflows, not just model response speed. Capacity delivery, power, cooling and customer concentration remain risks. AWS, Azure and Google Cloud offer alternative general-purpose compute platforms."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Company spotlight: Irregular raises $200 million for AI security",
+        "body": "Frontier AI security lab Irregular announced a $200 million Series B on December 15 to develop model evaluations, defensive capabilities and containment of autonomous AI. Funding is confirmed by the company; effectiveness across all deployments is not established.",
+        "source": "Irregular research and announcement index",
+        "url": "https://www.irregular.com/research",
+        "published": "2026-12-15",
+        "context": "An AI evaluation is a repeatable test of model behaviour. Containment means limiting what an agent can access or change even when it makes an unsafe decision. Irregular's work addresses advanced model capabilities and security controls; adjacent alternatives include independent evaluation labs such as METR and specialist AI security vendors.",
+        "impact": "Enterprises should evaluate task completion and security together. A useful agent must complete legitimate tasks while respecting permission boundaries. Funding does not replace independent evidence, customer-specific testing or operational monitoring."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Evergreen research spotlight: SWE-bench",
+        "body": "SWE-bench by Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press and Karthik Narasimhan (Princeton-led research) was peer-reviewed at ICLR 2024, following its October 10, 2023 preprint. It evaluates software repair using 2,294 issues from 12 Python repositories. The original study's strongest tested model resolved 1.96% of tasks; this historical result is not a current model ranking.",
+        "source": "ICLR 2024 proceedings",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html",
+        "published": "",
+        "context": "Rather than ask a model to write a small function, the benchmark asks it to modify an existing project and satisfy tests. This requires understanding dependencies and interactions across files. Test coverage, benchmark contamination and language diversity limit what the score can establish.",
+        "impact": "Create a private evaluation set of real defects, check hidden regression tests and security requirements, and compare human review effort alongside resolution rates. Do not use a benchmark score as a release approval."
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "title": "AI-assisted attacks, Gulf computing capacity and network resilience",
     "status": "Reviewed",

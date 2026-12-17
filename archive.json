@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "AI cyber defense, legacy system breaches and optical infrastructure",
+    "status": "Reviewed",
+    "summary": "Google restricts access to a specialized cyber-defense model, a US government breach highlights legacy-system risk, AWS expands optical networking supply and Cyera raises capital for data security.",
+    "watch": "Watch responsible vulnerability disclosure, the ongoing breach investigation, optical component deployment and independent evidence of agent security effectiveness. No new cooling, water or storage breakthrough is asserted in this edition.",
+    "actions": "Inventory legacy services, enforce least privilege for AI agents, require security test evidence at release gates and measure network performance per workload.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Google introduces restricted Gemini Titanium cyber-defense model",
+        "body": "Google announced Gemini Titanium on December 16 for approved security partners rather than general public access. A cyber-defense model helps specialists examine software for weaknesses before criminals exploit them. Google reports that testing identified more than 100 previously unknown vulnerabilities in two days; these findings are undergoing responsible disclosure, not evidence that every system is protected.",
+        "source": "Google DeepMind",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "published": "2026-12-16",
+        "context": "A zero-day is a previously unknown software weakness. Responsible disclosure gives maintainers an opportunity to investigate and fix weaknesses before details become public. Google’s Fairwind Beacon tier requires additional vetting and security controls.",
+        "impact": "Security teams should combine AI-assisted discovery with human validation, isolated testing, patch prioritization and auditable access. Benchmark performance is not a guarantee of production safety."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "US Justice Department confirms legacy alert system breach",
+        "body": "Reuters reported on December 16 that a legacy emergency notification system at the US Justice Department was breached in a wider AI-assisted hacking campaign. The department said the affected system was being retired, was taken offline and did not cause significant service disruption. Investigation continues; the full scope of exposure remains uncertain.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/",
+        "published": "2026-12-16",
+        "context": "Legacy applications can remain reachable even after a replacement is introduced. A crisis notification platform may hold contact details and sensitive communications. This is a material update to earlier reporting about attacks on government systems.",
+        "impact": "Maintain an inventory of internet-facing services, remove retired systems, verify patch deployment and rehearse incident response. Do not assume a service is safe merely because it is no longer actively used."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Confirmed",
+        "title": "AWS expands laser-chip supply agreement with STMicroelectronics",
+        "body": "STMicroelectronics announced a multiyear, multibillion-dollar agreement on December 16 to supply lasers for AWS data center optical connections. Optical connections carry information as light rather than electrical signals over copper. Large AI clusters need to exchange enormous quantities of information between computing devices; slow links can leave expensive accelerators waiting.",
+        "source": "STMicroelectronics",
+        "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+        "published": "2026-12-16",
+        "context": "Indium phosphide is a semiconductor material used to generate light in optical communication devices. The agreement is a commercial supply commitment, not evidence that all planned capacity is already deployed. Coherent and Lumentum are other optical-component suppliers.",
+        "impact": "Faster links may improve utilization and energy efficiency, but actual savings depend on network design, conversion overhead and workload. Infrastructure buyers should measure throughput, latency and energy per completed task."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Company spotlight: Cyera raises $1 billion for enterprise data and agent security",
+        "body": "Cyera announced a $1 billion funding round at a $20 billion valuation on December 16. Its platform aims to help organizations identify sensitive information, understand who can access it and govern AI agents that act on it. Imagine an invoice-processing agent that needs supplier records but must never access employee medical records: data classification and permission controls help enforce that boundary.",
+        "source": "Cyera",
+        "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+        "published": "2026-12-16",
+        "context": "Data security posture management identifies sensitive data and risky access patterns across systems. Cyera is an established growth-stage vendor; adjacent competitors include BigID and Microsoft Purview. Funding and valuation are not independent proof of effectiveness.",
+        "impact": "Enterprise buyers should test actual permission enforcement, coverage of their data sources, false positives, audit evidence and resistance to misleading instructions before adopting a platform."
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "AI coding security, memory supply and the rise of CPU-powered agents",
     "status": "Reviewed",

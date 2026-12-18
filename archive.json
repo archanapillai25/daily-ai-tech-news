@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "AI memory capacity, agent identities and rural infrastructure",
+    "status": "Reviewed",
+    "summary": "Micron plans new HBM packaging capacity, Palo Alto Networks targets agent identity security, Brookings examines rural infrastructure pressures, and ToolEmu offers an evergreen approach to agent safety testing.",
+    "watch": "Track manufacturing milestones, acquisition closing, local infrastructure approvals and independent agent-security evaluations. No fresh verified storage-media or cooling breakthrough is asserted.",
+    "actions": "Test agent permissions and prompt-injection resistance, audit credentials, require release evidence and measure infrastructure resource consumption.",
+    "cards": [
+      {
+        "topic": "Storage innovations",
+        "level": "Confirmed",
+        "title": "Micron plans $25 billion US high-bandwidth memory packaging facility",
+        "body": "Reuters reported on December 17 that Micron plans a $25 billion advanced memory packaging facility in Marcy, New York. High-bandwidth memory (HBM) feeds data rapidly to AI processors, much like a kitchen needs ingredients delivered quickly to keep cooks working. Stacked memory dies sit near the processor and communicate over wide connections. The planned production start is 2031; a pilot line with Wolfspeed is targeted for 2028.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+        "published": "2026-12-17",
+        "context": "Packaging connects memory dies and processors into usable assemblies. Heat, manufacturing yields and capacity constrain supply. Samsung and SK Hynix compete in HBM. The announcement is an investment plan, not operating capacity.",
+        "impact": "Measure memory usage and cost per completed AI task; do not assume near-term supply relief."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Palo Alto Networks plans to acquire Clutch Security for agent identity governance",
+        "body": "On December 17 Palo Alto Networks announced its planned purchase of Clutch Security. Non-human identities are digital credentials used by software rather than people. An invoice agent might use a service account to read supplier records; if that account can also authorize payments, the agent has excessive authority. Clutch maps relationships between agents, credentials, owners and accessible resources to help identify such risks.",
+        "source": "Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+        "published": "2026-12-17",
+        "context": "The proposed integration with Prisma AIRS and Idira is subject to closing, expected in fiscal Q3 2027. Official financial terms were not disclosed. Adjacent identity-security alternatives include CyberArk and Microsoft Entra; capabilities differ.",
+        "impact": "Inventory agent credentials, enforce least privilege, rotate secrets and require independent authorization for sensitive operations. Vendor claims require validation against actual enterprise workflows."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Confirmed",
+        "title": "Brookings finds rural governments face growing data center planning pressures",
+        "body": "A December 17 Brookings analysis estimates 2,125 active US data centers and 5,301 additional facilities in various planning or construction stages as of October. Around 86% of planned sites fall in census-defined rural areas, but only 28% are in nonmetropolitan counties. These definitions differ because rural communities can sit inside metropolitan counties.",
+        "source": "Brookings",
+        "url": "https://www.brookings.edu/articles/rural-data-center-boom-local-capacity/",
+        "published": "2026-12-17",
+        "context": "The authors estimate planned facilities need roughly four times the energy of active facilities on average. These are projections, not measured consumption. Rural host counties have substantially smaller budgets than metropolitan hosts, making specialist review of power, water and land agreements challenging.",
+        "impact": "Evaluate grid connections, cooling water, community consent and realistic delivery milestones before committing to capacity. Planned projects may be delayed or cancelled."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Evergreen research: ToolEmu tests AI agents without risking live systems",
+        "body": "ToolEmu is a research framework that simulates the tools an AI agent uses, allowing risky behavior to be tested without touching actual accounts or records. In a fictional payment workflow, an emulator can imitate a banking API and reveal whether an agent attempts an unauthorized transfer. The researchers tested 144 scenarios across 36 high-stakes toolkits. Human assessment judged 68.8% of identified failures to be plausible real-world failures; the safest tested agent still showed potentially severe failures in 23.9% of cases according to the automated evaluator.",
+        "source": "ICLR 2024",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html",
+        "published": "",
+        "context": "Yangjun Ruan, Honghua Dong, Andrew Wang, Silviu Pitis, Yongchao Zhou, Jimmy Ba, Yann Dubois, Chris Maddison and Tatsunori Hashimoto; University of Toronto, Vector Institute and Stanford. Preprint September 25, 2023; peer-reviewed ICLR 2024. Historical results do not measure current models. Simulated tools and automated judges can miss or invent failure modes.",
+        "impact": "Build isolated agent test environments, validate findings with deterministic permission checks and human review, and require evidence before production release."
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "title": "AI cyber defense, legacy system breaches and optical infrastructure",
     "status": "Reviewed",

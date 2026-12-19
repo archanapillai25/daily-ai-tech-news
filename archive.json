@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "AI cyber pressure, chip supply constraints and real-time collaboration",
+    "status": "Reviewed",
+    "summary": "Bank security concerns and Huawei's reported chip targets highlight the operational limits of AI expansion. A real-time AI preview and historical context-window research show why careful evaluation matters.",
+    "watch": "Watch verified incident attribution, actual chip deliveries, preview access and independent model evaluations. No fresh verified storage-media or water-efficiency breakthrough selected.",
+    "actions": "Test rollback, least privilege, prompt injection, context retrieval and workload performance before release.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Needs validation",
+        "title": "US banks report a surge in suspected AI-assisted cyberattacks",
+        "body": "The Wall Street Journal reported on December 18 that major US banks suspect state-linked actors are behind some increasingly rapid attacks. Attribution remains an assessment, not a proven conclusion; China denies supporting hacking. AI can shorten the time between identifying a weakness and attempting to exploit it. Banks also use automation to detect and remediate weaknesses, but hurried changes can disrupt critical services.",
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+        "published": "2026-12-18",
+        "context": "A security patch is a software correction. Applying it quickly matters, but testing and rollback planning remain essential. A separate FinCEN incident is under investigation; do not assume the incidents share a cause.",
+        "impact": "Track time to validated remediation, inventory exposed services, rehearse rollback and require human approval for high-impact automated changes."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Assumption",
+        "title": "Huawei's 2027 AI chip target faces memory supply constraints",
+        "body": "Reuters reported on December 18 that Huawei is targeting more than two million AI chips in 2027, citing sources. This is a planning target, not a guaranteed shipment figure. High-bandwidth memory supplies data rapidly to AI processors; shortages can limit the number of usable accelerator systems even when processor production expands.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+        "published": "2026-12-18",
+        "context": "Manufacturing yield means the proportion of usable chips produced. Advanced memory and processor fabrication both constrain supply. Alternative memory can involve performance compromises. Nvidia is a major competitor, but the products and markets are not interchangeable.",
+        "impact": "Buyers should benchmark actual workloads and confirm delivery commitments rather than planning around headline production targets."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Thinking Machines Lab previews real-time AI collaboration",
+        "body": "In a December 17 announcement, Thinking Machines Lab introduced Inkling Interaction, a model intended to follow an ongoing multimodal interaction and respond at appropriate moments. This is a limited preview, covered in December 18 reporting, rather than proof of broad production readiness. Unlike a conventional turn-by-turn chatbot, the design aims to make interaction itself part of the model.",
+        "source": "Thinking Machines Lab",
+        "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+        "published": "2026-12-17",
+        "context": "Imagine a tutor following a learner's screen and conversation while deciding when to speak. Google and OpenAI also develop real-time multimodal interfaces. Continuous context creates additional privacy and interruption-management challenges.",
+        "impact": "Evaluate interruption accuracy, latency, consent, data retention and permission boundaries before deploying continuous AI assistance."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Evergreen research: Why long-context AI can miss important information",
+        "body": "Lost in the Middle, first submitted July 6, 2023 by Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni and Percy Liang, examined multi-document question answering and key-value retrieval. The authors found that relevant information placed in the middle of lengthy inputs was often harder for tested models to retrieve than information near the beginning or end. The paper was accepted by the peer-reviewed journal TACL.",
+        "source": "Original research paper, arXiv",
+        "url": "https://arxiv.org/abs/2307.03172",
+        "published": "2023-07-06",
+        "context": "Context is the information a model receives with a request. A large context window does not guarantee reliable use of every detail. The study is historical and does not establish failure rates for current models.",
+        "impact": "Test requirements and policy retrieval with critical facts at different positions, check source citations and use focused retrieval rather than relying solely on long prompts."
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "AI memory capacity, agent identities and rural infrastructure",
     "status": "Reviewed",

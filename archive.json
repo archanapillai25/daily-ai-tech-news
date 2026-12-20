@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Healthcare outages and the operational cost of AI-era security",
+    "status": "Reviewed",
+    "summary": "Weekend reporting highlights healthcare service continuity and pressure on cyber incident response. An earlier chip security announcement offers a technical learning spotlight.",
+    "watch": "Confirm WellSky restoration and incident scope; monitor independent evidence of hardware security. No verified fresh storage or cooling breakthrough selected.",
+    "actions": "Test downtime procedures, rollback, access controls and recovery; measure incident response capacity.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Needs validation",
+        "title": "WellSky takes healthcare platforms offline as a precaution",
+        "body": "Business Insider reported December 19 that healthcare software provider WellSky detected suspicious activity and took some services offline. Personal Care and Home Health & Hospice were expected to remain unavailable through the weekend. The cause and scope were not disclosed; AI involvement and data theft are not established.",
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
+        "published": "2026-12-19",
+        "context": "A precautionary shutdown isolates systems while investigators assess risk. For example, a home-care provider may need an approved offline schedule when its normal software is unavailable.",
+        "impact": "Test continuity plans, secure offline records, restoration and reconciliation. Avoid treating a precautionary shutdown as proof of a breach."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Cybersecurity responders report rising pressure",
+        "body": "The Guardian reported December 19 that incident-response firms are struggling with the pace and volume of AI-assisted attacks. This is reporting on practitioner experience, not a universal measurement of attack rates.",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "published": "2026-12-19",
+        "context": "Incident response means investigating, containing and recovering from a security event. Automation can increase the number of alerts that humans must assess. Faster detection is useful only if teams can prioritize and safely remediate.",
+        "impact": "Exercise concurrent incidents, define escalation thresholds and measure time to containment and validated recovery. Keep human approval for consequential changes."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Company spotlight: Axelera AI and hardware roots of trust (December 16 announcement)",
+        "body": "Axelera AI and Kudelski Labs announced integration of a secure enclave into the Titania inference chiplet architecture on December 16. This is an earlier announcement, not breaking weekend news. A chiplet is a small silicon component combined with others in a package. A hardware root of trust provides a starting point for checking device identity and software integrity.",
+        "source": "Kudelski Labs and Axelera AI",
+        "url": "https://www.nagra.com/sites/default/files/2026-12/20261216_PressRelease_Kudelski%20Labs%20and%20Axelera%20AI%20Build%20Quantum-Ready%20Trust%20into%20%20Titania%20Chiplets%2C%20Protecting%20AI%20Models%20from%20Silicon%20to%20Data%20Center.pdf#page=1",
+        "published": "2026-12-16",
+        "context": "A secure enclave isolates sensitive operations such as cryptographic checks. The companies describe the design as post-quantum ready; that is a vendor claim, not independent certification. Nvidia and AMD are adjacent accelerator competitors.",
+        "impact": "Buyers should request evidence of secure boot, firmware update verification, key management and independent testing. Hardware protection does not replace application authorization."
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "AI cyber pressure, chip supply constraints and real-time collaboration",
     "status": "Reviewed",

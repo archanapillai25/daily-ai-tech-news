@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "AI defense economics, floating data centers and faster attention",
+    "status": "Reviewed",
+    "summary": "Fresh reporting on cybersecurity pricing, with an earlier infrastructure spotlight and peer-reviewed research.",
+    "watch": "Watch for concrete defender pricing changes and offshore pilot measurements.",
+    "actions": "Measure validated remediation time, benchmark memory traffic and test infrastructure failover.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Microsoft CEO calls for affordable AI cyber defense",
+        "body": "Associated Press reports that Satya Nadella wants advanced AI models to be accessible to trusted defenders, with pricing tied more closely to computing resources. This is a proposal, not an announced pricing change.",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984",
+        "published": "2026-12-21",
+        "context": "Security teams must validate alerts and test fixes, not merely discover weaknesses. Imagine a small software company facing a surge of urgent security findings: unpredictable AI bills could limit its ability to investigate them.",
+        "impact": "Compare cost per validated finding and safe remediation, not just cost per token. Keep authorization and regression checks in place."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Aikido tests the idea of floating AI infrastructure",
+        "body": "Earlier reporting from December 18 describes a planned offshore trial near Norway in early 2027. Aikido Technologies plans to combine wind generation, a recirculating freshwater cooling loop that releases heat to the ocean, batteries and grid backup. The trial is not proof of commercial viability.",
+        "source": "Associated Press via ABC News",
+        "url": "https://abcnews.com/amp/Technology/wireStory/floating-data-center-operate-off-norway-show-offshore-139036834",
+        "published": "2026-12-18",
+        "context": "Servers need both electricity and heat removal. Moving them offshore could change land and grid constraints but introduces marine maintenance, connectivity and environmental challenges. Conventional land-based liquid-cooled facilities are an alternative.",
+        "impact": "Require measured uptime, maintenance costs, energy use and marine impact before treating offshore capacity as a procurement option."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Evergreen research: FlashAttention reduces GPU memory traffic",
+        "body": "Attention helps a language model weigh relevant parts of its input. FlashAttention reorganizes the computation into small blocks to avoid repeatedly moving large intermediate results between GPU memory levels. Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra and Christopher Ré of Stanford and University at Buffalo published the work at NeurIPS 2022.",
+        "source": "NeurIPS 2022",
+        "url": "https://proceedings.neurips.cc/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract.html",
+        "published": "2022-11-28",
+        "context": "The authors reported a threefold GPT-2 training speedup in their historical experiment. The exact attention algorithm preserves the mathematical operation rather than approximating it. Results depend on hardware, sequence length and implementation; they do not establish current energy savings.",
+        "impact": "Benchmark latency, peak memory and numerical correctness on representative workloads before adopting optimized kernels."
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "Healthcare outages and the operational cost of AI-era security",
     "status": "Reviewed",

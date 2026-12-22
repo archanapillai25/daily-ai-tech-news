@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Cooling becomes strategic, release pipelines under scrutiny and AI safety evidence",
+    "status": "Reviewed",
+    "summary": "December 21 reporting on cooling investment and software supply-chain security, plus a research-based AI governance insight.",
+    "watch": "Watch regulatory approval of the cooling acquisition, verified infrastructure efficiency and evidence-based AI assurance. No fresh storage breakthrough verified.",
+    "actions": "Test build provenance, isolate signing keys, measure cooling energy and water, and require explicit AI safety claims.",
+    "cards": [
+      {
+        "topic": "Energy consumption",
+        "level": "Confirmed",
+        "title": "Trane agrees to buy Baltimore Aircoil for $6.75 billion",
+        "body": "On December 21 Trane announced a definitive agreement to acquire Baltimore Aircoil Company (BAC) for $6.75 billion. The deal is expected to close late in Q2 2027 subject to approvals and other conditions; it has not closed. BAC supplies equipment that transfers heat out of industrial and data center cooling systems.",
+        "source": "Trane Technologies SEC-filed announcement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+        "published": "2026-12-21",
+        "context": "Servers turn electricity into heat. Liquid cooling moves heat away from chips, but the heat still has to leave the building. Dry coolers use outdoor air; evaporative towers use water evaporation; hybrid systems combine approaches. The best choice depends on climate, water availability, load and electricity prices.",
+        "impact": "The deal illustrates the importance of cooling alongside computing capacity. Buyers should compare energy, water, maintenance and redundancy under actual operating conditions; the acquisition alone proves no efficiency gain."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Redis incident highlights the need to protect software build pipelines",
+        "body": "Check Point's December 21 threat bulletin revisits the Redis development-system compromise disclosed December 16. Redis confirmed compromised GitHub credentials and exposure of 8.4 MB of backups from 26 databases. Its December 17 update says its release review found no modified or unauthorized Redis software. AI involvement is not established.",
+        "source": "Check Point Research, December 21 threat bulletin",
+        "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+        "published": "2026-12-21",
+        "context": "A build pipeline turns source code into software customers install. If its credentials are stolen, an attacker may gain access even when the application itself has no known vulnerability. Redis reported replacing signing keys and verifying published artifacts, including rebuilding provider binaries.",
+        "impact": "Separate signing keys from build jobs, restrict automation permissions, rotate exposed credentials and verify artifact provenance before release. Distinguish confirmed data exposure from unproven software tampering."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "AI safety needs evidence, not just independent assessors",
+        "body": "University of York researchers led by Ibrahim Habli assessed OpenAI's proposed frontier AI training safety framework. Their analysis, reported December 21, identifies missing explicit safety goals, concrete hazards and deployment context. The original report is Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training, arXiv 2612.20208. Treat it as a preprint; peer review is not verified.",
+        "source": "University of York",
+        "url": "https://www.york.ac.uk/news-and-events/news/2026/research/ai-safety-labs/",
+        "published": "2026-12-18",
+        "context": "A safety case is a structured argument supported by evidence that a system is acceptably safe for a defined use. An independent reviewer cannot reliably judge a vague claim. For example, an HR agent should have an explicit requirement that it cannot disclose another employee's records, with permission tests and evidence. This is a framework critique, not a measured reduction in AI incidents.",
+        "impact": "Define hazards, operating boundaries, measurable acceptance criteria and evidence before asking for independent approval. Reassess when model, tools or permissions change."
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "AI defense economics, floating data centers and faster attention",
     "status": "Reviewed",

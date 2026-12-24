@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "AI agent defenses advance as automated attacks and compute demand grow",
+    "status": "Reviewed",
+    "summary": "Google introduces action-level agent oversight, security reporting highlights automated attacks, and infrastructure developers outline new capacity plans.",
+    "watch": "Independent agent-security evaluations, export approvals and data center commissioning. Full editorial source sweep remains incomplete.",
+    "actions": "Enforce independent authorization, prioritize exposed vulnerabilities and validate infrastructure delivery milestones.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Google adds security checks before AI agents act",
+        "body": "Prompt injection occurs when an agent mistakes instructions hidden in external content for legitimate commands. Google DeepMind disclosed an oversight system on December 21, with specialist coverage on December 23. It intercepts proposed operations and combines fixed policies, security services and selective AI assessment. It can allow, deny or request approval for actions.",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "published": "2026-12-21",
+        "context": "Help Net Security reports Gray Swan testing reduced mean attack success from 0.999% with existing defenses to 0.445% with added oversight, a relative reduction of about 55%. Google reports nearly 99% of internal actions pass uninterrupted. These are specific evaluations, not guarantees. Rollout is initially limited to selected Antigravity and Gemini capabilities.",
+        "impact": "For an enterprise assistant reading documents, independently check whether a proposed data transfer is authorized. Test denied permissions, multi-step attacks and false positives before release."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Automated security tools increase pressure on cyber defenders",
+        "body": "Financial Times reported December 23 that AI-enabled security testing tools are being repurposed for attacks. Their significance is the ability to automate repeated operations across many targets, rather than necessarily discovering new attack techniques.",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8",
+        "published": "2026-12-23",
+        "context": "Tools designed for legitimate penetration testing can be misused. The reporting does not establish that every recent breach involved AI.",
+        "impact": "Prioritize exposed systems, patch known vulnerabilities, restrict credentials and rehearse containment. QA and release teams should treat security remediation as a measurable delivery commitment."
+      },
+      {
+        "topic": "Data center capacity",
+        "level": "Confirmed",
+        "title": "Freedom Holding outlines planned $400 million AI equipment order",
+        "body": "A December 23 company update distributed through FinanceWire describes plans for 432 NVIDIA B300-powered servers in Kazakhstan. The initial equipment order is estimated at $400 million and delivery depends on US export approval.",
+        "source": "Freedom Holding update via FinanceWire",
+        "url": "https://www.tradingview.com/news/financewire%3Ab63e1a5bf094b%3A0-freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan/",
+        "published": "2026-12-23",
+        "context": "The initial servers would require approximately 6.5 MW of power. A separate proposed sovereign AI hub has an estimated $2 billion investment value. These are company plans, not installed capacity or completed purchases.",
+        "impact": "Regional AI cloud capacity could improve if the projects proceed. Buyers should verify actual delivery, commissioning, data residency and service availability before committing workloads."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Company spotlight: 3E Network evaluates energy storage for Finnish AI infrastructure",
+        "body": "3E Network announced a project review in Finland on December 23. It is evaluating energy storage, grid connections, cooling and heat recovery alongside its planned Mikkeli data center. Energy storage can buffer fluctuations in electricity demand rather than forcing the grid to absorb every short-lived peak.",
+        "source": "3E Network via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/23/3426815/0/en/3e-network-ceo-advances-discussions-with-invest-in-finland-and-tightens-mikkeli-ai-data-center-schedule-controls.html",
+        "published": "2026-12-23",
+        "context": "The announcement describes engineering reviews and exploratory discussions, not proof that storage or cooling systems are deployed or that new partnerships are finalized. Competing approaches include conventional grid-connected facilities and on-site power systems.",
+        "impact": "Infrastructure teams should assess power availability, cooling performance and commissioning evidence independently of announced project schedules."
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "AI defenses look beyond individual requests as infrastructure faces local constraints",
     "status": "Reviewed",

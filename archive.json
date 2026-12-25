@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "AI-assisted attacks expose security gaps as chip export rules tighten",
+    "status": "Reviewed",
+    "summary": "Recent primary-source security disclosures and December 24 reporting highlight inexpensive AI-assisted attacks, vulnerable testing environments and uncertainty over advanced chip exports.",
+    "watch": "Chip legislation signature and implementation; incident-response demand; remediation of exposed integration credentials.",
+    "actions": "Protect non-production systems, audit application permissions and validate chip supply commitments.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Microsoft examines the economics of AI-assisted attacks",
+        "body": "Microsoft Security Research disclosed on December 23 that it examined exposed attacker-operated systems containing AI agent conversations. In one case it estimated five days of model processing cost around $30. Agents also misunderstood instructions and produced unreliable results.",
+        "source": "Microsoft Security Research",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "published": "2026-12-23",
+        "context": "Inference is the computing work required to generate an AI response. The estimate covers inference alone, not the entire operation. The findings concern observed cases rather than a representative sample of all cybercrime.",
+        "impact": "Security teams should automate defensive triage while retaining human oversight and independent authorization for sensitive actions."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Cloudflare warns that testing environments need stronger protection",
+        "body": "Cloudflare reported on December 22 that requests to its REACT incident-response unit had risen 3,000% since December 1. December 24 coverage highlighted the pressure on defenders. The company observed attacks against development and testing systems.",
+        "source": "Cloudflare",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/?ref=explainx",
+        "published": "2026-12-22",
+        "context": "This measures requests to one response service, not worldwide attack frequency. A staging environment is a pre-production copy used to test changes before release. It may contain sensitive information even when it is not serving customers.",
+        "impact": "Inventory internet-accessible test systems, require authentication, patch them and avoid unnecessary copies of production data."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Missed-news update: Ivanti integration credentials targeted",
+        "body": "Microsoft reported on December 22 that an intrusion campaign targeted customer application integrations following access to a database containing credentials shared with Ivanti ITSM. Microsoft assesses that AI-assisted offensive automation was involved.",
+        "source": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+        "published": "2026-12-22",
+        "context": "An application identity allows software to access another service without an employee signing in each time. Excessive permissions can make compromised application credentials particularly damaging.",
+        "impact": "Affected organizations should follow the vendor guidance, review application permissions and audit unauthorized credential changes. Rotating a single original secret may not remove all unauthorized access."
+      },
+      {
+        "topic": "Business & technology",
+        "level": "Confirmed",
+        "title": "US advanced AI chip export legislation awaits signature",
+        "body": "Reuters reported on December 24 that President Trump intends to sign legislation restricting China's access to advanced AI chips. The bill includes chip tracking requirements and greater congressional oversight of exports. Beijing threatened retaliation.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+        "published": "2026-12-24",
+        "context": "Export controls govern which technologies can be sold to particular destinations. The reported intention to sign is not confirmation that the legislation is already in force.",
+        "impact": "AI infrastructure buyers should track actual legal requirements and supplier delivery commitments rather than assume announced chip capacity will be available."
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "AI agent defenses advance as automated attacks and compute demand grow",
     "status": "Reviewed",

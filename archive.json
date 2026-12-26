@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "WhatsApp strengthens encryption as AI research exposes new infrastructure bottlenecks",
+    "status": "Reviewed",
+    "summary": "Holiday coverage highlights WhatsApp's gradual quantum-resistant messaging upgrade, accelerated cryptography plans and new research on GPU efficiency.",
+    "watch": "Actual rollout coverage, cryptographic migration roadmaps and independent reproduction of GPU benchmarks.",
+    "actions": "Inventory cryptographic dependencies, test interoperability and benchmark AI serving under realistic workloads.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "WhatsApp begins adding quantum-resistant messaging protection",
+        "body": "December 25 coverage highlights Meta's December 21 announcement that WhatsApp has begun introducing hybrid post-quantum end-to-end encryption for individual conversations on mobile and web. End-to-end encryption protects message content between the sender and recipient. Hybrid protection combines existing cryptographic methods with newer ones designed to resist future quantum computers.",
+        "source": "Engineering at Meta",
+        "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+        "published": "2026-12-21",
+        "context": "An attacker could retain encrypted traffic today and attempt to decrypt it years later. The upgrade addresses that long-term risk. Meta targets completion of its planned mitigations by the end of 2027; rollout is gradual, not universal. The announcement does not establish that current WhatsApp encryption has been broken.",
+        "impact": "Businesses retaining sensitive information for years should inventory encryption dependencies and ask messaging and infrastructure providers about migration coverage."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Missed-news spotlight: Microsoft advances its cryptography migration target",
+        "body": "Microsoft announced on December 18 that its target for moving critical products and services to hybrid post-quantum cryptography is now the end of 2027 instead of 2029. AI-assisted mathematical research is one reason for the accelerated plan. Cryptographic agility means designing software so its security algorithms can be replaced without extensive application rewrites.",
+        "source": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+        "published": "2026-12-18",
+        "context": "Microsoft is working with the Post-Quantum Cryptography Alliance on interoperability and plans new inventory and readiness tools in early 2027. These are plans, not completed migration. The announcement does not demonstrate a general break of modern encryption.",
+        "impact": "Engineering and QA teams should identify libraries, certificates and signing mechanisms, test compatibility and plan staged migration with rollback controls."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Research spotlight: AI serving can benefit from chiplet-aware scheduling",
+        "body": "A December 23 preprint by Chihan Cui, Yang Zhou and Ming Liu studies GPUs assembled from multiple silicon dies, called chiplets. Although these dies operate as one GPU, their internal connections and shared resources can cause interference when computation and data transfers run simultaneously. The authors adapt vLLM, an AI model serving system, to account for the hardware layout.",
+        "source": "arXiv — Cui, Zhou and Liu",
+        "url": "https://arxiv.org/abs/2612.39729",
+        "published": "2026-12-23",
+        "context": "On an eight-GPU AMD MI300X server, using four models from 30 to 671 billion parameters, the authors report up to 5.08 times throughput and 16.3 times lower tail latency compared with colocated serving. Tail latency measures the slowest requests rather than the average. These are maximum reported gains in a particular experimental configuration, not universal improvements. Peer review has not been established.",
+        "impact": "Infrastructure teams should benchmark concurrent workloads, slow-request latency and stability on their own hardware before adopting scheduling changes. Better utilization may reduce capacity pressure, but energy savings were not established by these figures."
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "AI-assisted attacks expose security gaps as chip export rules tighten",
     "status": "Reviewed",

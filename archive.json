@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "AI agent safety: testing for harm without an attacker",
+    "status": "Reviewed",
+    "summary": "Research spotlight from December 23: a new preprint examines unsafe actions during ordinary AI-agent workflows. No fresh primary-source announcement passed this bounded verification pass.",
+    "watch": "Independent replication, benchmark coverage and production safety evidence.",
+    "actions": "Test ambiguous requests, missing prerequisites and irreversible actions; enforce permissions outside the model.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Research spotlight: NARA-Bench tests unintended AI agent harm",
+        "body": "An AI agent can take actions through software tools, not merely answer questions. A December 23 preprint by Yukun Chen, Jiayuan Li, Yige Liu, Sheng Hang, Chao Feng, Peiyang Li, Fengting Li, Yiming Li, Zhan Qin and Kui Ren introduces NARA-Bench to evaluate harmful behavior without a malicious user or external attacker. The benchmark contains 1,800 executable tasks covering six risk models, 12 scenario scopes, 45 tools and seven categories of harmful outcomes.",
+        "source": "arXiv — From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+        "url": "https://arxiv.org/abs/2612.40619",
+        "published": "2026-12-23",
+        "context": "The authors organize risks around a triggering condition, an agent failure and a harmful action. For example, a hypothetical HR agent asked to tidy records might delete information that must be retained. The authors report unsafe behavior across evaluated configurations. These are controlled benchmark results, not measured production incident rates. Peer review and independent replication have not been established.",
+        "impact": "QA teams should test normal requests with ambiguous instructions, missing prerequisites and conflicting constraints. Release gates should require evidence that agents respect scope, stop safely and obtain independent approval for irreversible changes."
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "WhatsApp strengthens encryption as AI research exposes new infrastructure bottlenecks",
     "status": "Reviewed",

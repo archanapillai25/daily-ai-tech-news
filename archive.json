@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Gemini adds cryptography safeguards as researchers model AI power spikes",
+    "status": "Reviewed",
+    "summary": "Google DeepMind announced new restrictions on cryptographic misuse on December 27. Mistral reported service recovery, while a December 24 research preprint explores how AI training affects electricity grids.",
+    "watch": "Watch for evidence of safeguard effectiveness, Mistral incident details and independent validation of AI workload power models.",
+    "actions": "Test legitimate security workflows after model updates, design fallback paths for AI APIs and measure peak power demand as well as average consumption.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Google DeepMind adds safeguards against cryptographic misuse",
+        "body": "On December 27 Google DeepMind announced a rollout of protections on Gemini Carbon and Neon intended to prevent misuse against widely deployed encryption methods. It also plans to clarify its prohibited-use policy. Defensive work, including migration to quantum-resistant encryption, remains supported according to Google.",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "published": "2026-12-27",
+        "context": "Cryptography protects information and verifies identities. Cryptanalysis studies weaknesses in those protections. The same AI capability can help defenders find flaws or help attackers exploit them. Google acknowledges that safeguards can mistakenly reject legitimate requests. The announcement does not establish that existing encryption has been universally broken or that the new controls prevent every attack.",
+        "impact": "Software teams should regression-test legitimate security workflows when model policies change and maintain independent review of cryptographic code. Organizations should inventory encryption dependencies and plan migration rather than rely on AI provider restrictions alone."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Company spotlight: Mistral reports recovery from service disruptions",
+        "body": "Mistral's official status history records resolved disruptions spanning December 26 and 27, affecting several APIs and managed workflows. Reuters separately reported a company statement about a security incident affecting a limited number of sandboxes. The relationship between the service disruptions and that incident is not established by the status history.",
+        "source": "Mistral AI status history",
+        "url": "https://status.mistral.ai/history?date=2026-12-23",
+        "published": "2026-12-27",
+        "context": "A sandbox is an isolated computing environment used to run or test software. An API lets other applications use a provider's capabilities. Mistral competes with providers such as OpenAI, Anthropic and Google in model services. A resolved service status does not establish that no data was exposed; detailed incident scope remains to be verified.",
+        "impact": "Enterprise teams should test timeout handling, safe retries and fallback providers. Avoid automatically replaying irreversible transactions when an AI service recovers."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Research spotlight: modeling sudden AI training power fluctuations",
+        "body": "A December 24 preprint by Jiaqi Ma, Yuzhang Lin, Jiansheng Wang and Wenqi Cui proposes a dynamic model connecting AI training settings and hardware to changing electricity demand. It accounts for computation, communication and competition for hardware resources. The authors report validation against real training datasets and a demonstration in electromagnetic transient simulation.",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.40329",
+        "published": "2026-12-24",
+        "context": "Training GPUs can alternate between intensive calculation and exchanging information. Their power demand can therefore change rapidly even when average consumption looks stable. Electromagnetic transient simulation models short-term electrical behavior. The paper is a preprint; institutional affiliations, peer review and numerical accuracy results were not independently established in this pass.",
+        "impact": "Grid planners and data center operators could use workload-aware simulations to evaluate electrical equipment and operational risks. The study does not demonstrate actual grid-wide savings or a deployed commercial solution."
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "AI agent safety: testing for harm without an attacker",
     "status": "Reviewed",

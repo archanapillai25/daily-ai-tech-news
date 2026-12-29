@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "AI agent security: enforce permissions outside the model",
+    "status": "Reviewed",
+    "summary": "Evergreen company spotlight revisiting Microsoft’s October release of Execution Containers in light of renewed December coverage. Fresh incident claims are excluded pending primary-source checks.",
+    "watch": "Container adoption, policy enforcement and independent security testing.",
+    "actions": "Restrict agent permissions, test denied operations and require approval for sensitive transactions.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Evergreen spotlight: Microsoft Execution Containers",
+        "body": "Microsoft announced general availability of Microsoft Execution Containers (MXC) on October 7, 2026. An execution container is a restricted environment in which software runs. Administrators can specify which files and network destinations an AI agent may access, with restrictions enforced outside the model. Renewed December coverage highlights the importance of this approach; it is not a new December product launch.",
+        "source": "Microsoft Windows Developer Blog",
+        "url": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/",
+        "published": "2026-10-07",
+        "context": "For example, a coding assistant could edit a project folder but be prevented from modifying production configuration. Microsoft describes process isolation across Windows, macOS and Linux, with separate Windows sessions available for longer-running workloads. Its October announcement names Codex and GitHub Copilot among supported agents. Isolation does not guarantee correctness or prevent damage within authorized resources.",
+        "impact": "QA should test both permitted and denied actions. Release teams should require evidence of enforced permissions, auditability and rollback before granting agents write access."
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "Gemini adds cryptography safeguards as researchers model AI power spikes",
     "status": "Reviewed",

@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Google discloses Gemini code theft from a testing environment",
+    "status": "Reviewed",
+    "summary": "Google's December 29 disclosure highlights why development and testing systems need strong identity controls and protection for intellectual property.",
+    "watch": "Further findings on the scope of copied code and the credential vulnerability.",
+    "actions": "Audit non-production access, isolate sensitive artifacts, monitor unusual downloads and rehearse credential revocation.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Google confirms Gemini code theft over Christmas",
+        "body": "Google disclosed on December 29 that an intruder accessed a separate cloud test environment on December 24–25 through a weakness involving an employee credential and copied code associated with Gemini 4 Hydrogen and Carbon. Google says it cut off access, found no evidence of model alteration or unauthorized access to customer or training data, and is investigating with law enforcement. The precise material copied, including whether trained model weights were involved, remains undisclosed.",
+        "source": "Google — Heather Adkins and Chris Betz",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "published": "2026-12-29",
+        "context": "A testing environment is a place to validate software before deployment. Model weights are numerical values learned during training; they differ from the software that operates a model. Code theft does not automatically establish weight theft or compromise of the live service. Alphabet also disclosed the incident in a December 29 regulatory filing.",
+        "impact": "For software teams, the lesson is to protect test environments as valuable assets: restrict employee and service identities, separate production secrets, monitor artifact downloads, and verify that revoked credentials cannot regain access. QA should test these controls and release managers should require evidence before promoting sensitive builds. These are recommendations, not findings about Google's specific controls."
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "AI agent security: enforce permissions outside the model",
     "status": "Reviewed",

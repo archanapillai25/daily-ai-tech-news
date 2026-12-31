@@ -3,14 +3,14 @@
     "date": "2026-12-31",
     "title": "Zoho breach, voice AI advances and emerging security risks",
     "status": "Reviewed",
-    "summary": "December 31 expanded edition: Zoho's confirmed breach, attributed reports on AI security, voice models, chip financing and banking resilience, plus the original evergreen hardware research insight.",
+    "summary": "Developments in cybersecurity, voice AI, chip financing and banking resilience, alongside research into AI hardware performance.",
     "watch": "",
     "actions": "Benchmark time to first token, generation speed, concurrency and memory utilization. Treat proposed hardware improvements as research until independently demonstrated.",
     "cards": [
       {
         "topic": "AI security",
         "level": "Confirmed",
-        "title": "Missed-news update: Zoho confirms customer records breach",
+        "title": "Zoho confirms customer records breach",
         "body": "On December 30 Zoho disclosed that social engineering compromised two employee work accounts. One was used to copy customer records. Zoho says it blocked access and secured the accounts. Customer application data and login credentials were unaffected, according to the company.",
         "source": "Zoho security notice",
         "url": "https://www.zoho.com/blog/general/security-notice.html",
@@ -21,7 +21,7 @@
       {
         "topic": "AI security",
         "level": "Needs validation",
-        "title": "Unverified: Reuters reports unsuccessful hacking attempts against Anthropic",
+        "title": "Reuters reports unsuccessful hacking attempts against Anthropic",
         "body": "Reuters reported on December 30, citing a person familiar with the matter, that Anthropic experienced unsuccessful hacking attempts around the time of Google's breach. The source reported no impact to models, code or customer data.",
         "source": "Reuters",
         "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
@@ -32,7 +32,7 @@
       {
         "topic": "AI security",
         "level": "Needs validation",
-        "title": "Missed-news update — Unverified: Claude Desktop fraud-prevention test removed",
+        "title": "Claude Desktop fraud-prevention test removed",
         "body": "The Guardian reported on December 29 that Anthropic stopped a device-information collection test after privacy concerns. Yahoo Finance reported that the test affected fewer than 10% of personal accounts and excluded Team and Enterprise plans.",
         "source": "The Guardian",
         "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
@@ -43,7 +43,7 @@
       {
         "topic": "AI & technology",
         "level": "Needs validation",
-        "title": "Unverified: Alibaba launches Qwen-Audio-4 voice models",
+        "title": "Alibaba launches Qwen-Audio-4 voice models",
         "body": "TechNode reported on December 30 that Alibaba released voice models for live conversation, speech synthesis and recognition, with some post-training performed on its own Zhenwu chips. The live model reportedly listens and speaks simultaneously.",
         "source": "TechNode",
         "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
@@ -54,7 +54,7 @@
       {
         "topic": "Data center capacity",
         "level": "Needs validation",
-        "title": "Unverified: Oracle reportedly arranges $15.7 billion financing for custom AI chips",
+        "title": "Oracle reportedly arranges $15.7 billion financing for custom AI chips",
         "body": "Hindustan Times reported on December 30, citing The Information, that Oracle arranged financing of up to $15.7 billion from Broadcom for OpenAI's Jalapeno chips.",
         "source": "Hindustan Times citing The Information",
         "url": "https://www.hindustantimes.com/world-news/us-news/oracle-arranges-15-7-billion-broadcom-loan-to-buy-openais-custom-jalape-o-ai-chips-report-says-101798636741159.html",
@@ -65,7 +65,7 @@
       {
         "topic": "Business & technology",
         "level": "Needs validation",
-        "title": "Unverified: Indian banks reportedly directed to simulate cyberattacks",
+        "title": "Indian banks reportedly directed to simulate cyberattacks",
         "body": "Times of India reported on December 31 that the Reserve Bank of India directed banks to simulate more than two dozen cyberattack and fraud scenarios and report results.",
         "source": "Times of India",
         "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-asks-banks-to-simulate-over-two-dozen-cyberattacks-fraud-scenarios-amid-rising-ai-threats-report/articleshow/137177596.cms",

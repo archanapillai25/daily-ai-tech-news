@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Evergreen insight: Why AI inference is a memory problem",
+    "status": "Reviewed",
+    "summary": "No fresh candidate met the primary-source threshold in this bounded pass. Today's learning edition examines the hardware bottleneck behind AI responses.",
+    "watch": "",
+    "actions": "Benchmark time to first token, generation speed, concurrency and memory utilization. Treat proposed hardware improvements as research until independently demonstrated.",
+    "cards": [
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Why faster processors alone cannot make AI responses faster",
+        "body": "When an AI model generates text, it repeatedly uses learned numerical parameters to predict the next token, or piece of text. Moving those parameters and intermediate data between memory and processors can limit speed. In a January 8, 2026 preprint, Xiaoyu Ma and David Patterson identify memory and communication as key inference hardware challenges. They outline research directions including high-bandwidth flash, processing near memory, stacked memory and logic, and lower-latency connections. These are proposed architectural directions, not proof of production savings.",
+        "source": "Ma and Patterson, arXiv preprint",
+        "url": "https://arxiv.org/abs/2601.05047",
+        "published": "2026-01-08",
+        "context": "Training builds a model; inference runs it. A processor can be idle while waiting for data, much like a factory waiting for supplies. Memory capacity determines how much information fits, while bandwidth determines how quickly it can move. The paper is a research perspective, not a verified commercial benchmark.",
+        "impact": "Teams should measure response latency, throughput and memory use together, rather than purchasing hardware based solely on peak arithmetic performance. Test representative prompt lengths and concurrent users before deployment."
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "Google discloses Gemini code theft from a testing environment",
     "status": "Reviewed",

@@ -1,5 +1,114 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "AI safety reporting, privacy incidents and new model research",
+    "status": "Reviewed",
+    "summary": "New York's frontier AI safety rules take effect, while disclosures by Anthropic and Plaud highlight privacy risks beyond chat content. Arcee releases two base models; research advances 3D generation and robot adaptation. A critical helpdesk vulnerability and a large power agreement illustrate the infrastructure and security demands of AI.",
+    "watch": "Look for independent confirmation of the Codex telemetry remediation, affected-file notifications from Plaud, the availability of TRELLIS.3 weights, and regulatory approvals for Xcel's planned capacity.",
+    "actions": "Review AI vendor data flows, including titles and analytics; keep sensitive data out of uncommitted source files; patch exposed support platforms; define incident escalation and independent evaluation criteria before deploying AI.",
+    "cards": [
+      {
+        "topic": "Business & technology",
+        "level": "Confirmed",
+        "title": "New York's AI safety reporting rules take effect",
+        "body": "From January 1, covered frontier AI developers generally have 72 hours to report a qualifying critical safety incident once they conclude one occurred or learn enough facts to reasonably believe it did. Incidents with an imminent threat of death or serious injury have a separate 24-hour disclosure requirement. The law does not apply to every AI company.",
+        "source": "New York State Senate, signed S8828, General Business Law §1422(3)",
+        "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+        "published": "",
+        "context": "The signed amendment establishes an incident-reporting system and obligations for covered developers. Reporting depends on the type of model and incident rather than any ordinary software problem.",
+        "impact": "For teams building powerful AI, document incident categories, evidence, escalation owners and independent safety evaluation results before release."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Anthropic discloses unintended sharing of Claude titles and location data",
+        "body": "Anthropic says its fraud-prevention provider Sift received chat, project and artifact titles that it did not need, and in limited cases mobile location information. The company says it did not share complete conversations with Sift and is working with the supplier to remove the affected data.",
+        "source": "Anthropic, Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "published": "",
+        "context": "This is a distinct disclosure from the earlier Claude Desktop fraud-prevention testing report. Even a short automatically generated title can reveal sensitive information, such as the subject of an unannounced business plan.",
+        "impact": "Enterprise reviews should cover metadata and suppliers, not only chat content. Ask what is collected, how long it is retained and how deletion is verified."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "Plaud reports unauthorized access to some customer recordings",
+        "body": "Plaud reports that an unauthorized actor accessed certain recordings, transcripts and AI summaries in some customer workspaces. The company detected suspicious cloud storage activity on December 15 and identified affected files on December 31. It says it blocked the access and has not found evidence of misuse.",
+        "source": "Plaud cybersecurity incident notice",
+        "url": "https://security.plaud.ai/notice",
+        "published": "2026-12-31",
+        "context": "Meeting transcripts and generated summaries can contain the same confidential material as the audio itself. Plaud has not disclosed the total number of affected files or customers in its notice.",
+        "impact": "Check the provider's affected-account notifications, restrict recording of sensitive meetings and review transcript access, retention and security commitments."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Confirmed",
+        "title": "Arcee releases Neo-Flash and Neo-Lite base models",
+        "body": "Arcee AI introduced two downloadable pretrained models on January 1. Neo-Flash-Base has 426 billion parameters in total; the company reports that about 7 billion are activated for a single pass, with approximately 13 billion weight activations per token when layers repeat. Neo-Lite-Base is an earlier model with 206 billion total parameters.",
+        "source": "Arcee AI, Neo-Flash-Base and Neo-Lite-Base announcement",
+        "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+        "published": "2027-01-01",
+        "context": "A mixture-of-experts model routes work to a small subset of its learned components. A looping model reuses some layers to refine its processing. Neither an active-parameter count nor a total count alone predicts memory requirements or application quality.",
+        "impact": "These are base models, not proof of a deployment-ready assistant. Evaluate licensing, actual hardware cost, task performance and safety before adapting one for enterprise use."
+      },
+      {
+        "topic": "AI security",
+        "level": "Needs validation",
+        "title": "Developer reports Codex Desktop sent local code changes with analytics disabled",
+        "body": "A developer's public report describes tests in which Codex Desktop transmitted local code differences despite analytics being switched off. A Git diff records file changes, and might include proprietary work or secret-shaped text. OpenAI acknowledged a bug in a public discussion and said it had disabled the feature and was discarding incoming events; the report and full remediation require independent validation.",
+        "source": "Developer report, OpenAI Codex GitHub issue #71902",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "published": "2026-12-31",
+        "context": "Analytics are intended to measure software operation. A privacy setting needs to govern every path that collects data, not just the primary analytics client. The report does not establish that all users were affected.",
+        "impact": "Validate telemetry behavior in a non-sensitive test repository and review where secrets are stored. Follow the issue and vendor updates for affected versions and remediation evidence."
+      },
+      {
+        "topic": "AI & technology",
+        "level": "Confirmed",
+        "title": "Microsoft's TRELLIS.3 research combines 3D creation and local editing",
+        "body": "Microsoft's official TRELLIS.3 repository describes a generative system able to produce a complete 3D shape or revise selected geometry while retaining surrounding parts. Shape generation inference code is available in the repository; the pretrained model weights are subject to release approval.",
+        "source": "Microsoft TRELLIS.3 official repository",
+        "url": "https://github.com/microsoft/TRELLIS.3",
+        "published": "",
+        "context": "For example, a product designer might want to update a handle without rebuilding the whole product model. The research aims to combine shape creation and editing in one system, rather than using separate models for each operation.",
+        "impact": "The approach could support product visualization, games and other design workflows, but the code release alone does not establish usable model availability or production quality."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "HaloPSA vulnerability added to exploited vulnerability list",
+        "body": "Canada's Cyber Centre confirmed that the US Cybersecurity and Infrastructure Security Agency added CVE-2026-160777 to its catalogue of exploited vulnerabilities on December 31. It affects HaloPSA, a platform used by IT support and service-management teams.",
+        "source": "Canadian Centre for Cyber Security, AV26-1308 update",
+        "url": "https://www.cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+        "published": "2026-12-31",
+        "context": "An authentication bypass can let an unauthorized person reach functions that should require authentication. Support platforms may connect to customer systems and hold sensitive operational data, making exposure particularly serious.",
+        "impact": "Inventory affected systems, consult the official vendor advisory, apply the recommended update and review signs of unauthorized access. Do not wait for a routine release window if exposed."
+      },
+      {
+        "topic": "Energy consumption",
+        "level": "Confirmed",
+        "title": "Xcel Energy signs long-term power agreement for a data center",
+        "body": "Xcel Energy's regulatory disclosure describes a 20-year supply agreement for an unnamed hyperscale customer, supported by about 4.4 gigawatts of planned new generating resources and roughly $8 billion of additional investment. The company expects to seek regulatory approvals in 2027.",
+        "source": "Xcel Energy Form 8-K, US SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+        "published": "2026-12-31",
+        "context": "The 4.4 GW is planned generation capacity, not electricity already delivered to an operating AI data center. About 3 GW would be owned by the utility and the remainder secured through purchase agreements.",
+        "impact": "AI computing expansion increasingly depends on energy contracts, grid infrastructure and approvals. These conditions can affect the pace and cost of new data-center capacity."
+      },
+      {
+        "topic": "Research papers",
+        "level": "Confirmed",
+        "title": "Research spotlight: DreamOne uses imagined videos to adapt robot models",
+        "body": "A December 31 arXiv preprint by Junyu Zhang and colleagues describes a way for a model that predicts both video and robot actions to improve on unfamiliar tasks. It generates several possible future videos, assesses which appear successful and uses selected examples for further training. The authors report improvements on unseen tasks in simulation and Franka robot manipulation.",
+        "source": "Junyu Zhang et al., DreamOne, arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.51192",
+        "published": "2026-12-31",
+        "context": "Rather than obtaining a fresh set of recorded human or robot actions for every new task, the model creates candidate visual demonstrations. Evaluating whether imagined results are physically plausible remains a challenge.",
+        "impact": "This is a preprint and an experimental approach, not evidence that arbitrary robots can safely learn any task. Test real-world reliability and failure recovery alongside improvements on research benchmarks."
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "Zoho breach, voice AI advances and emerging security risks",
     "status": "Reviewed",

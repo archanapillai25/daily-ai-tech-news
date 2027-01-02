@@ -109,6 +109,126 @@
     ]
   },
   {
+    "date": "2027-01-01",
+    "title": "New encryption deadlines, security risks and AI power demand",
+    "status": "Reviewed",
+    "summary": "US agencies accelerate cryptographic migration timelines following recent research advances. Anthropic's security priorities, ZeroTier's recovery guidance, the GitHub Actions response and mobile security reports illustrate practical security concerns. Energy agreements, semiconductor collaboration and financial-stability risks show the wider economic impacts of AI.",
+    "watch": "Follow the revised NIST algorithm transition schedule, vendor incident notices, chip export implementation and construction and regulatory milestones for new data-center power.",
+    "actions": "Inventory cryptographic dependencies and software versions; plan algorithm migration and verify backups, access controls and CI/CD integrity. Evaluate AI infrastructure commitments against demand, power availability and financing risk.",
+    "cards": [
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "US agencies accelerate post-quantum cryptography migration",
+        "body": "NIST announced revised cryptographic transition timings on December 30 after a joint statement with the NSA and other US agencies. Elliptic curves smaller than 384 bits, including P-256 and Ed25519, are now deprecated in NIST's transition schedule; the schedule disallows most new uses of those curves after December 31, 2027. This follows advances in cryptanalysis and progress toward quantum computers.",
+        "source": "NIST, Accelerating Cryptographic Algorithm Transition Timelines",
+        "url": "https://csrc.nist.gov/news/2026/accelerating-cryptographic-algorithm-transition",
+        "published": "2026-12-30",
+        "context": "Public-key cryptography helps secure connections and authenticate messages. Deprecation is a recommendation to migrate, not evidence that every connection using the older algorithms has been compromised; Reuters reported that research had not yet demonstrated a practical attack on P-256. Post-quantum standards such as ML-KEM and ML-DSA use different mathematical constructions.",
+        "impact": "Inventory key exchange and signature algorithms, check libraries and service dependencies, and test the replacement algorithms. Plan migration based on your applicable standards and risk."
+      },
+      {
+        "topic": "AI security",
+        "level": "Needs validation",
+        "title": "Anthropic CEO signals greater investment in security",
+        "body": "According to reporting on Dario Amodei's December 30 public remarks, Anthropic intends to give security more resources in 2027 even if that delays new model development. The CEO said the company had already reassigned technical staff to security work.",
+        "source": "Anadolu Agency, reporting on Anthropic CEO statement",
+        "url": "https://aa.com.tr/en/world/anthropic-to-ramp-up-cybersecurity-investments-even-at-cost-of-slower-ai-development/4176488",
+        "published": "2026-12-31",
+        "context": "Anthropic's earlier published risk update separately describes delaying a major training run to strengthen protection for model weights and improve alignment. A policy commitment is not itself evidence of completed protections.",
+        "impact": "For AI delivery teams, link release gates to demonstrated security controls and report actual evaluation results rather than treating a plan as evidence of readiness."
+      },
+      {
+        "topic": "Energy consumption",
+        "level": "Confirmed",
+        "title": "NRG announces Texas power project for a hyperscale data center",
+        "body": "NRG Energy announced a long-term contract to serve about 1 GW of new data-center demand. It plans a nearby 1.2 GW natural gas power plant at an estimated cost of $3.2 billion. The company's target is initial generation in late 2029 and full contracted capacity in early 2030, contingent on project milestones.",
+        "source": "NRG Energy December 30 release, filed with the SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+        "published": "2026-12-30",
+        "context": "A data center needs sustained power, not just installed GPUs. Co-locating generation can reduce reliance on existing grid resources, although construction, emissions, fuel availability and financing remain important tradeoffs.",
+        "impact": "Treat future generation as planned rather than operating capacity when assessing data-center expansion or computing service costs."
+      },
+      {
+        "topic": "AI security",
+        "level": "Confirmed",
+        "title": "ZeroTier publishes network recovery guidance after security incident",
+        "body": "ZeroTier's recovery FAQ advises customers to move connected devices to newly created networks after its December 21 security incident. The provider says that it rebuilt hosted controllers with new keys, but network identifiers remain cryptographically associated with controller keys.",
+        "source": "ZeroTier official incident support FAQ",
+        "url": "https://docs.zerotier.com/incident-support-faq/",
+        "published": "2026-12-29",
+        "context": "Virtual networking tools connect devices across locations. A controller's keys are important for deciding which devices may participate in a network.",
+        "impact": "Affected administrators should follow ZeroTier's migration guidance, confirm connectivity before retiring an old network, review account access and reset multifactor authentication where appropriate."
+      },
+      {
+        "topic": "AI security",
+        "level": "Needs validation",
+        "title": "Reported attacks on unpatched Safari underline mobile update urgency",
+        "body": "Security researchers cited by MacRumors described an evolving attack affecting unpatched versions of iOS that could expose browser data. Apple had already addressed a relevant WebKit flaw in iOS 27.3 on December 14. The extent of successful attacks is not established.",
+        "source": "MacRumors, reporting on iVerify and Report URI researchers",
+        "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+        "published": "2026-12-31",
+        "context": "WebKit is the engine that processes web content in Safari. A malicious page can trigger a vulnerable browser without the user knowingly installing an app. Apple lists the related flaw as CVE-2026-132519 in its official security update.",
+        "impact": "Install the latest supported security updates on mobile devices, including managed employee devices. A software update addresses the vulnerability; it does not prove a previously exposed device was never compromised."
+      },
+      {
+        "topic": "AI security",
+        "level": "Needs validation",
+        "title": "GitHub reportedly mitigates potential Actions security issue",
+        "body": "The Hacker News reports that GitHub addressed a potential security flaw that could have affected certain automated workflows, temporarily reducing availability while mitigation was deployed. GitHub's incident status separately confirms that runner assignment and settings-update incidents were resolved; further security details have not been released.",
+        "source": "The Hacker News, reporting on GitHub CTO statement",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "published": "2026-12-31",
+        "context": "GitHub Actions can build, test and deploy software automatically. Its control plane coordinates the workflows and where they run. Temporary operational disruption is not proof a customer's code was compromised.",
+        "impact": "Check the provider's eventual incident analysis, review failed or delayed release jobs, and verify runner access and deployment records before retrying an important pipeline."
+      },
+      {
+        "topic": "Business & technology",
+        "level": "Confirmed",
+        "title": "RBI highlights financial and cyber risks linked to AI investment",
+        "body": "India's Reserve Bank released its December 2026 Financial Stability Report, noting that financing connections associated with AI and cyber incidents could magnify financial-system risks as investment expectations change. The report also describes the Indian financial system as resilient.",
+        "source": "Reserve Bank of India, Financial Stability Report announcement",
+        "url": "https://rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64288",
+        "published": "2026-12-31",
+        "context": "A wave of AI infrastructure investment can create dependencies among lenders, technology companies and suppliers. If projected demand falls, the effects may spread beyond individual technology firms.",
+        "impact": "Review technology capital spending against realistic utilization and revenue assumptions. Include cyber resilience and supplier concentration in enterprise risk planning."
+      },
+      {
+        "topic": "Emerging companies",
+        "level": "Needs validation",
+        "title": "SkyeChip continues talks on AI computing partnership",
+        "body": "The Edge Malaysia reports that Malaysian chip designer SkyeChip delayed incorporation of a proposed venture with French chip company SiPearl while talks continue. The planned collaboration focuses on Arm's Neoverse CSS N4 platform; the latest report says an earlier separate technology-access approval lapsed.",
+        "source": "The Edge Malaysia, reporting on SkyeChip exchange filing",
+        "url": "https://theedgemalaysia.com/node/831642",
+        "published": "2026-12-31",
+        "context": "Ready-designed processor subsystems can shorten chip-development work. SkyeChip's planned collaboration combines design intellectual property and verification with server processor and system expertise.",
+        "impact": "Watch whether the partnership reaches a definitive agreement and receives necessary licensing approvals. This is an emerging hardware initiative, not an announcement of shipping AI processors."
+      },
+      {
+        "topic": "Business & technology",
+        "level": "Needs validation",
+        "title": "US chip export control legislation moves toward implementation",
+        "body": "Associated Press reported that a US bill strengthening advanced chip export controls was expected to become law on January 1 without a presidential signature. Reported provisions include tracking and tougher penalties. Exact applicability and implementation timing should be confirmed against the final legal text.",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+        "published": "",
+        "context": "Export rules can affect who may buy advanced processors and semiconductor manufacturing equipment. Congressional passage and implementation by regulators are different milestones.",
+        "impact": "Technology procurement teams should verify applicable licensing and supplier terms rather than infer that every AI chip or destination is covered."
+      },
+      {
+        "topic": "Business & technology",
+        "level": "Needs validation",
+        "title": "US public-benefits IT systems face eligibility changes in 2027",
+        "body": "StateScoop reports that state Medicaid and nutrition assistance programs face system changes to implement new federal eligibility and payment requirements. The publication describes concerns about the time available to build and test changes and proposals that could change implementation dates.",
+        "source": "StateScoop",
+        "url": "https://statescoop.com/states-face-another-year-of-benefits-it-and-eligibility-overhauls-as-h-r-1-changes-take-shape-in-2027/",
+        "published": "2026-12-31",
+        "context": "Eligibility systems turn legal requirements into rules that determine who can receive benefits. Incorrect data or logic can deny someone a service even when the underlying regulation entitles them to it.",
+        "impact": "For public-sector technology teams, trace rules to test cases, include accessibility and error recovery, and verify effective dates before deploying changes. This is a reported modernization challenge, not proof that all states face the same deadline."
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "Zoho breach, voice AI advances and emerging security risks",
     "status": "Reviewed",
